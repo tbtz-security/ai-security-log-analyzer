@@ -1,0 +1,144 @@
+Jan 15 02:13:16 web-prod-01 sshd[10001]: Accepted password for david from 197.210.55.12 port 40819 ssh2
+Jan 15 02:13:17 web-prod-01 sshd[10002]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 02:14:52 web-prod-01 sshd[10003]: Accepted password for deploy from 102.89.44.10 port 44572 ssh2
+Jan 15 02:14:53 web-prod-01 sshd[10004]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 02:18:56 web-prod-01 sshd[10005]: Accepted password for backup from 197.210.55.12 port 59349 ssh2
+Jan 15 02:18:57 web-prod-01 sshd[10006]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 02:21:12 web-prod-01 sshd[10007]: Accepted password for ubuntu from 197.210.55.12 port 43070 ssh2
+Jan 15 02:21:13 web-prod-01 sshd[10008]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 02:23:46 web-prod-01 sudo[10009]: david : TTY=pts/0 ; PWD=/home/david ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jan 15 02:26:25 web-prod-01 sudo[10010]: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Jan 15 02:27:27 web-prod-01 sudo[10011]: deploy : TTY=pts/1 ; PWD=/var/www ; USER=root ; COMMAND=/usr/bin/apt update
+Jan 15 02:29:28 web-prod-01 sshd[10012]: Invalid user pi from 198.51.100.23 port 59309
+Jan 15 02:29:29 web-prod-01 sshd[10013]: Failed password for invalid user pi from 198.51.100.23 port 59309 ssh2
+Jan 15 02:32:57 web-prod-01 sshd[10014]: Invalid user postgres from 198.51.100.23 port 45231
+Jan 15 02:32:58 web-prod-01 sshd[10015]: Failed password for invalid user postgres from 198.51.100.23 port 45231 ssh2
+Jan 15 02:35:08 web-prod-01 sshd[10016]: Invalid user support from 198.51.100.23 port 51149
+Jan 15 02:35:09 web-prod-01 sshd[10017]: Failed password for invalid user support from 198.51.100.23 port 51149 ssh2
+Jan 15 02:37:16 web-prod-01 sshd[10018]: Invalid user test from 198.51.100.23 port 47055
+Jan 15 02:37:17 web-prod-01 sshd[10019]: Failed password for invalid user test from 198.51.100.23 port 47055 ssh2
+Jan 15 02:39:24 web-prod-01 sshd[10020]: Invalid user git from 198.51.100.23 port 43039
+Jan 15 02:39:25 web-prod-01 sshd[10021]: Failed password for invalid user git from 198.51.100.23 port 43039 ssh2
+Jan 15 02:39:32 web-prod-01 sshd[10022]: Failed password for ubuntu from 185.220.101.14 port 59782 ssh2
+Jan 15 02:39:43 web-prod-01 sshd[10023]: Failed password for root from 185.220.101.14 port 55054 ssh2
+Jan 15 02:39:47 web-prod-01 sshd[10024]: Failed password for root from 185.220.101.14 port 52403 ssh2
+Jan 15 02:39:59 web-prod-01 sshd[10025]: Invalid user oracle from 185.220.101.14 port 49606
+Jan 15 02:40:00 web-prod-01 sshd[10026]: Failed password for invalid user oracle from 185.220.101.14 port 49606 ssh2
+Jan 15 02:40:06 web-prod-01 sshd[10027]: Failed password for ubuntu from 185.220.101.14 port 58918 ssh2
+Jan 15 02:40:12 web-prod-01 sshd[10028]: Failed password for root from 185.220.101.14 port 41501 ssh2
+Jan 15 02:40:18 web-prod-01 sshd[10029]: Failed password for ubuntu from 185.220.101.14 port 42614 ssh2
+Jan 15 02:40:25 web-prod-01 sshd[10030]: Failed password for root from 185.220.101.14 port 52455 ssh2
+Jan 15 02:40:30 web-prod-01 sshd[10031]: Invalid user test from 185.220.101.14 port 51954
+Jan 15 02:40:31 web-prod-01 sshd[10032]: Failed password for invalid user test from 185.220.101.14 port 51954 ssh2
+Jan 15 02:40:37 web-prod-01 sshd[10033]: Failed password for ubuntu from 185.220.101.14 port 51641 ssh2
+Jan 15 02:40:39 web-prod-01 sshd[10034]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=185.220.101.14
+Jan 15 02:40:51 web-prod-01 sshd[10035]: Failed password for ubuntu from 45.155.205.77 port 42339 ssh2
+Jan 15 02:40:57 web-prod-01 sshd[10036]: Invalid user admin from 45.155.205.77 port 57502
+Jan 15 02:40:58 web-prod-01 sshd[10037]: Failed password for invalid user admin from 45.155.205.77 port 57502 ssh2
+Jan 15 02:41:07 web-prod-01 sshd[10038]: Invalid user admin from 45.155.205.77 port 55147
+Jan 15 02:41:08 web-prod-01 sshd[10039]: Failed password for invalid user admin from 45.155.205.77 port 55147 ssh2
+Jan 15 02:41:14 web-prod-01 sshd[10040]: Failed password for ubuntu from 45.155.205.77 port 58250 ssh2
+Jan 15 02:41:20 web-prod-01 sshd[10041]: Failed password for ubuntu from 45.155.205.77 port 41832 ssh2
+Jan 15 02:41:29 web-prod-01 sshd[10042]: Failed password for root from 45.155.205.77 port 50336 ssh2
+Jan 15 02:41:35 web-prod-01 sshd[10043]: Failed password for ubuntu from 45.155.205.77 port 42168 ssh2
+Jan 15 02:41:41 web-prod-01 sshd[10044]: Invalid user oracle from 45.155.205.77 port 50311
+Jan 15 02:41:42 web-prod-01 sshd[10045]: Failed password for invalid user oracle from 45.155.205.77 port 50311 ssh2
+Jan 15 02:41:52 web-prod-01 sshd[10046]: Invalid user test from 45.155.205.77 port 52964
+Jan 15 02:41:53 web-prod-01 sshd[10047]: Failed password for invalid user test from 45.155.205.77 port 52964 ssh2
+Jan 15 02:41:58 web-prod-01 sshd[10048]: Invalid user admin from 45.155.205.77 port 48679
+Jan 15 02:41:59 web-prod-01 sshd[10049]: Failed password for invalid user admin from 45.155.205.77 port 48679 ssh2
+Jan 15 02:42:10 web-prod-01 sshd[10050]: Invalid user admin from 45.155.205.77 port 58394
+Jan 15 02:42:11 web-prod-01 sshd[10051]: Failed password for invalid user admin from 45.155.205.77 port 58394 ssh2
+Jan 15 02:42:20 web-prod-01 sshd[10052]: Failed password for ubuntu from 45.155.205.77 port 59155 ssh2
+Jan 15 02:42:28 web-prod-01 sshd[10053]: Invalid user oracle from 45.155.205.77 port 53087
+Jan 15 02:42:29 web-prod-01 sshd[10054]: Failed password for invalid user oracle from 45.155.205.77 port 53087 ssh2
+Jan 15 02:42:31 web-prod-01 sshd[10055]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=45.155.205.77
+Jan 15 02:42:41 web-prod-01 sshd[10056]: Invalid user admin from 103.87.169.22 port 56696
+Jan 15 02:42:42 web-prod-01 sshd[10057]: Failed password for invalid user admin from 103.87.169.22 port 56696 ssh2
+Jan 15 02:42:46 web-prod-01 sshd[10058]: Failed password for root from 103.87.169.22 port 41543 ssh2
+Jan 15 02:42:55 web-prod-01 sshd[10059]: Invalid user admin from 103.87.169.22 port 45242
+Jan 15 02:42:56 web-prod-01 sshd[10060]: Failed password for invalid user admin from 103.87.169.22 port 45242 ssh2
+Jan 15 02:43:05 web-prod-01 sshd[10061]: Invalid user oracle from 103.87.169.22 port 42081
+Jan 15 02:43:06 web-prod-01 sshd[10062]: Failed password for invalid user oracle from 103.87.169.22 port 42081 ssh2
+Jan 15 02:43:16 web-prod-01 sshd[10063]: Invalid user test from 103.87.169.22 port 59526
+Jan 15 02:43:17 web-prod-01 sshd[10064]: Failed password for invalid user test from 103.87.169.22 port 59526 ssh2
+Jan 15 02:43:28 web-prod-01 sshd[10065]: Invalid user oracle from 103.87.169.22 port 48238
+Jan 15 02:43:29 web-prod-01 sshd[10066]: Failed password for invalid user oracle from 103.87.169.22 port 48238 ssh2
+Jan 15 02:43:40 web-prod-01 sshd[10067]: Failed password for root from 103.87.169.22 port 43753 ssh2
+Jan 15 02:43:44 web-prod-01 sshd[10068]: Failed password for ubuntu from 103.87.169.22 port 51146 ssh2
+Jan 15 02:43:49 web-prod-01 sshd[10069]: Failed password for ubuntu from 103.87.169.22 port 54246 ssh2
+Jan 15 02:43:51 web-prod-01 sshd[10070]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=103.87.169.22
+Jan 15 02:45:52 web-prod-01 sshd[10071]: Accepted password for root from 185.220.101.14 port 54867 ssh2
+Jan 15 02:45:53 web-prod-01 sshd[10072]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Jan 15 02:47:10 web-prod-01 sudo[10073]: root : TTY=pts/2 ; PWD=/root ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Jan 15 03:00:43 web-prod-01 sshd[10074]: Accepted password for deploy from 197.210.55.12 port 49779 ssh2
+Jan 15 03:00:44 web-prod-01 sshd[10075]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 03:15:55 web-prod-01 sshd[10076]: Accepted password for deploy from 102.89.44.10 port 52252 ssh2
+Jan 15 03:15:56 web-prod-01 sshd[10077]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 03:19:04 web-prod-01 sshd[10078]: Accepted password for david from 154.113.16.5 port 56010 ssh2
+Jan 15 03:19:05 web-prod-01 sshd[10079]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 03:22:21 web-prod-01 sshd[10080]: Accepted password for backup from 154.113.16.5 port 47846 ssh2
+Jan 15 03:22:22 web-prod-01 sshd[10081]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 03:26:57 web-prod-01 sshd[10082]: Accepted password for david from 197.210.55.12 port 55924 ssh2
+Jan 15 03:26:58 web-prod-01 sshd[10083]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 03:38:09 web-prod-01 sshd[10084]: Accepted password for deploy from 102.89.44.10 port 55574 ssh2
+Jan 15 03:38:10 web-prod-01 sshd[10085]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 03:49:23 web-prod-01 sshd[10086]: Accepted password for backup from 41.203.78.9 port 46940 ssh2
+Jan 15 03:49:24 web-prod-01 sshd[10087]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 03:59:58 web-prod-01 sshd[10088]: Accepted password for backup from 41.203.78.9 port 52236 ssh2
+Jan 15 03:59:59 web-prod-01 sshd[10089]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 04:06:04 web-prod-01 sshd[10090]: Accepted password for ubuntu from 197.210.55.12 port 48123 ssh2
+Jan 15 04:06:05 web-prod-01 sshd[10091]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 04:17:20 web-prod-01 sshd[10092]: Accepted password for backup from 197.210.55.12 port 59277 ssh2
+Jan 15 04:17:21 web-prod-01 sshd[10093]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 04:31:25 web-prod-01 sshd[10094]: Accepted password for deploy from 197.210.55.12 port 42326 ssh2
+Jan 15 04:31:26 web-prod-01 sshd[10095]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 04:39:31 web-prod-01 sshd[10096]: Accepted password for deploy from 197.210.55.12 port 41029 ssh2
+Jan 15 04:39:32 web-prod-01 sshd[10097]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 04:46:07 web-prod-01 sshd[10098]: Accepted password for deploy from 154.113.16.5 port 55906 ssh2
+Jan 15 04:46:08 web-prod-01 sshd[10099]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 05:01:39 web-prod-01 sshd[10100]: Accepted password for deploy from 41.203.78.9 port 47962 ssh2
+Jan 15 05:01:40 web-prod-01 sshd[10101]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 05:06:08 web-prod-01 sshd[10102]: Accepted password for ubuntu from 102.89.44.10 port 43090 ssh2
+Jan 15 05:06:09 web-prod-01 sshd[10103]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 05:16:13 web-prod-01 sshd[10104]: Accepted password for backup from 41.203.78.9 port 53470 ssh2
+Jan 15 05:16:14 web-prod-01 sshd[10105]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 05:30:36 web-prod-01 sshd[10106]: Accepted password for david from 197.210.55.12 port 53193 ssh2
+Jan 15 05:30:37 web-prod-01 sshd[10107]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 05:37:12 web-prod-01 sshd[10108]: Accepted password for david from 102.89.44.10 port 46278 ssh2
+Jan 15 05:37:13 web-prod-01 sshd[10109]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 05:42:31 web-prod-01 sshd[10110]: Accepted password for ubuntu from 102.89.44.10 port 53824 ssh2
+Jan 15 05:42:32 web-prod-01 sshd[10111]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 05:53:08 web-prod-01 sshd[10112]: Accepted password for ubuntu from 102.89.44.10 port 42470 ssh2
+Jan 15 05:53:09 web-prod-01 sshd[10113]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 05:56:15 web-prod-01 sshd[10114]: Accepted password for david from 197.210.55.12 port 57713 ssh2
+Jan 15 05:56:16 web-prod-01 sshd[10115]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 06:06:47 web-prod-01 sshd[10116]: Accepted password for deploy from 102.89.44.10 port 53317 ssh2
+Jan 15 06:06:48 web-prod-01 sshd[10117]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 06:12:13 web-prod-01 sshd[10118]: Accepted password for deploy from 41.203.78.9 port 41921 ssh2
+Jan 15 06:12:14 web-prod-01 sshd[10119]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 06:27:44 web-prod-01 sshd[10120]: Accepted password for david from 41.203.78.9 port 48690 ssh2
+Jan 15 06:27:45 web-prod-01 sshd[10121]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 06:41:17 web-prod-01 sshd[10122]: Accepted password for backup from 41.203.78.9 port 58211 ssh2
+Jan 15 06:41:18 web-prod-01 sshd[10123]: pam_unix(sshd:session): session opened for user backup by (uid=0)
+Jan 15 06:47:22 web-prod-01 sshd[10124]: Accepted password for deploy from 102.89.44.10 port 49722 ssh2
+Jan 15 06:47:23 web-prod-01 sshd[10125]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Jan 15 06:51:01 web-prod-01 sshd[10126]: Accepted password for david from 154.113.16.5 port 41873 ssh2
+Jan 15 06:51:02 web-prod-01 sshd[10127]: pam_unix(sshd:session): session opened for user david by (uid=0)
+Jan 15 07:02:08 web-prod-01 sshd[10128]: Accepted password for ubuntu from 102.89.44.10 port 41863 ssh2
+Jan 15 07:02:09 web-prod-01 sshd[10129]: pam_unix(sshd:session): session opened for user ubuntu by (uid=0)
+Jan 15 07:07:14 web-prod-01 sshd[10130]: Accepted password for root from 197.210.55.12 port 46089 ssh2
+Jan 15 07:07:15 web-prod-01 sshd[10131]: pam_unix(sshd:session): session opened for user root by (uid=0)
+Jan 15 07:07:32 web-prod-01 sshd[10132]: Failed password for david from 203.0.113.77 port 47707 ssh2
+Jan 15 07:07:44 web-prod-01 sshd[10133]: Failed password for david from 203.0.113.77 port 58667 ssh2
+Jan 15 07:08:02 web-prod-01 sshd[10134]: Failed password for david from 203.0.113.77 port 42686 ssh2
+Jan 15 07:15:18 web-prod-01 sshd[10135]: Accepted password for backup from 154.113.16.5 port 46693 ssh2
+Jan 15 07:21:48 web-prod-01 sshd[10136]: Accepted password for backup from 41.203.78.9 port 44288 ssh2
+Jan 15 07:31:28 web-prod-01 sshd[10137]: Accepted password for backup from 197.210.55.12 port 40305 ssh2
+Jan 15 07:37:01 web-prod-01 sshd[10138]: Accepted password for david from 197.210.55.12 port 57617 ssh2
+Jan 15 07:40:17 web-prod-01 sshd[10139]: Accepted password for backup from 102.89.44.10 port 51436 ssh2
+Jan 15 07:49:52 web-prod-01 sshd[10140]: Accepted password for backup from 154.113.16.5 port 45169 ssh2
+Jan 15 07:55:59 web-prod-01 sshd[10141]: Accepted password for backup from 197.210.55.12 port 58173 ssh2
+Jan 15 07:59:35 web-prod-01 sshd[10142]: Accepted password for deploy from 154.113.16.5 port 43782 ssh2
+Jan 15 08:04:57 web-prod-01 sshd[10143]: Accepted password for deploy from 154.113.16.5 port 49232 ssh2
+Jan 15 08:14:14 web-prod-01 sshd[10144]: Accepted password for deploy from 154.113.16.5 port 56561 ssh2

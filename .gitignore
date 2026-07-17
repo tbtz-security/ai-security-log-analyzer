@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated output (keep the folder, ignore generated artifacts)
+reports/*.md
+!reports/report.md
+*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log.bak
