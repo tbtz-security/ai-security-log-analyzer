@@ -69,7 +69,7 @@ flowchart LR
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/AI-Security-Log-Analyzer.git
+git clone git clone https://github.com/tbtz-security/ai-security-log-analyzer.git
 cd AI-Security-Log-Analyzer
 
 python3 -m venv venv
