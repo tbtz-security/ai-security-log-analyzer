@@ -50,6 +50,16 @@ flowchart LR
     C --> F[(reports/report.md)]
     D --> G[CSV / Markdown Export]
 ```
+## Screenshots
+
+**Dashboard Overview** — metric cards, severity breakdown, and attack-type distribution at a glance:
+![Dashboard Overview](screenshots/dashboard.png)
+
+**Events** — searchable, filterable event table with expandable incident details:
+![Events Table](screenshots/events.png)
+
+**SOC Incident Report** — auto-generated executive summary, MITRE ATT&CK mapping, and recommendations:
+![Incident Report](screenshots/report.png)
 
 **Design principles:**
 - `analyzer.py` has zero UI or AI dependencies — it's pure, testable detection logic.
