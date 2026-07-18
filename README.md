@@ -37,16 +37,6 @@ It was built as a portfolio project for Junior SOC Analyst / AI Security Enginee
 - ⬇️ **CSV and Markdown export**
 - 🧱 **Graceful degradation** — works fully offline with a deterministic rule-based summary if no AI provider is reachable
 
-## Screenshots
-
-> Screenshots are omitted from this repository since it was generated in a headless environment. Replace this section with real screenshots after running the app locally — recommended captures:
-
-| View | Description |
-|---|---|
-| `screenshots/dashboard.png` | Main dashboard with metric cards and severity chart |
-| `screenshots/events.png` | Searchable/filterable event table with expandable incident details |
-| `screenshots/report.png` | Rendered SOC incident report preview tab |
-
 ## Architecture
 
 ```mermaid
